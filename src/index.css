@@ -1,0 +1,83 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-primary: #C9A84C;
+  --color-primary-dark: #0A0A0A;
+  --color-primary-light: #E5C97A;
+  --color-accent: #FF3B3B;
+  --color-accent-dark: #CC2020;
+  --color-surface: rgba(255, 255, 255, 0.05);
+  --color-surface-hover: rgba(255, 255, 255, 0.08);
+  --color-border: rgba(201, 168, 76, 0.2);
+  --color-text: #F0F0F0;
+  --color-text-muted: #A0A0A0;
+
+  --font-heading: 'Bebas Neue', sans-serif;
+  --font-script: 'Dancing Script', cursive;
+  --font-body: 'Inter', sans-serif;
+}
+
+@layer base {
+  html {
+    background: #0A0A0A;
+  }
+
+  body {
+    font-family: var(--font-body);
+    background: #0A0A0A;
+    color: #F0F0F0;
+    overflow-x: hidden;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+}
+
+@layer utilities {
+  .glass {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(201, 168, 76, 0.15);
+  }
+
+  .glass-hover:hover {
+    background: rgba(255, 255, 255, 0.08);
+    border-color: rgba(201, 168, 76, 0.3);
+  }
+
+  .text-gradient-gold {
+    background: linear-gradient(135deg, #C9A84C, #E5C97A, #C9A84C);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .neon-gold {
+    text-shadow: 0 0 20px rgba(201, 168, 76, 0.6), 0 0 40px rgba(201, 168, 76, 0.3);
+  }
+
+  .neon-red {
+    box-shadow: 0 0 20px rgba(255, 59, 59, 0.5), 0 0 40px rgba(255, 59, 59, 0.2);
+  }
+
+  .mesh-bg {
+    background:
+      radial-gradient(ellipse 80% 60% at 20% 40%, rgba(201, 168, 76, 0.12) 0%, transparent 60%),
+      radial-gradient(ellipse 60% 80% at 80% 60%, rgba(255, 59, 59, 0.08) 0%, transparent 60%),
+      radial-gradient(ellipse 100% 100% at 50% 0%, rgba(201, 168, 76, 0.05) 0%, transparent 50%),
+      #0A0A0A;
+  }
+
+  .barber-pole-line {
+    background: linear-gradient(
+      90deg,
+      transparent 0%,
+      rgba(201, 168, 76, 0.8) 45%,
+      rgba(255, 255, 255, 0.9) 50%,
+      rgba(201, 168, 76, 0.8) 55%,
+      transparent 100%
+    );
+  }
+}
